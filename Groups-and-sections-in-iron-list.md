@@ -56,10 +56,10 @@ In this case, iron-list would become a wrapper and templates would be put inside
 
 ```html
 <iron-list select-template="selectTemplate">
-  <template id="a">
+  <template is="iron-list-template" id="a">
     <div>Render A</div>
   </template>
-  <template id="b">
+  <template is="iron-list-template" id="b">
     <div>Render B</div>
   </template>
 </iron-list>
