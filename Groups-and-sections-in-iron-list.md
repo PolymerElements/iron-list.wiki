@@ -4,7 +4,7 @@ The advantage of this approach is that we could maintain the virtual list proper
 
 ### Challenges in the current implementation
 
-From an API design point of view, iron-list doesn't support multiple templates. The only workaround is to add `dom-if` sub-templates and bind them to a function that can determinate if that sub-template should be used to render an item. Of course, these template instances will not be fully recycled since in the worst case scenario the sub-templates will be swapped every time a new item instance is assigned to the main template. The fact is that iron-list only has notion of a single type of template as today.
+From an API design point of view, iron-list doesn't support multiple templates. The only workaround is to add `dom-if` sub-templates and bind them to a function that can determinate if that sub-template should be used to render an item. Of course, these template instances will not be fully recycled since in the worst case scenario the sub-templates will be swapped every time a new item instance is assigned. The fact is that as today, iron-list only has notion of a single type of template.
 
 ### Alternatives
 
