@@ -10,7 +10,7 @@ From an API design point of view, iron-list doesn't support multiple templates. 
 
 **1. Non-breaking change**
 
-The user adds dom-if sub-templates to the main template.
+The user adds `dom-if` sub-templates to the main template.
 
 ```html
 <iron-list select-template="selectTemplate">
@@ -25,7 +25,7 @@ The user adds dom-if sub-templates to the main template.
 </iron-list>
 ```
 
-Notice the new `select-template` attribute. This will be function defined in current scope and it could hint iron-list about which template was used by returning a key that identifies the template instance.
+Notice the new `select-template` attribute. This will be a function defined in current scope such that it could return a key that identifies the template instance.
 
 ```js
   selectTemplate: function(item) {
@@ -74,5 +74,5 @@ In this case, iron-list would become a wrapper and templates would be put inside
   }
 ```
 
-In this case, iron-list could map the return value of `selectTemplate` to a template id.
+The main difference of this approach is that iron-list could map the return value of `selectTemplate` to a template id.
 
