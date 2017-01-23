@@ -1,6 +1,6 @@
 # Requirements to make iron-list 2.0 work with Polymer 1.0:
 
-1. Templatizer:
+## Templatizer
 
 Dependency in v2:
 ```js
